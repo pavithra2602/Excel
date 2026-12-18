@@ -1,5 +1,7 @@
 # Excel Sales Dashboard
 
+![Excel Dashboard](excel_dashboard.png)
+
 Interactive Excel dashboard built from 5,000 retail orders (synthetic data in the data folder).
 
 - Region dropdown (yellow cell) filters the KPIs, category table and monthly trend
